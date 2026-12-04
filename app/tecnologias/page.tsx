@@ -1,5 +1,5 @@
 import Image from "next/image";
-import tecnologiasJson from "@/app/data/tecnologias.json";
+import tecnologiasJson from "../data/tecnologias.json";
 
 export default function Page() {
   const tecnologias = JSON.parse(
